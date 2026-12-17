@@ -55,3 +55,11 @@
 {"at":"2026-12-17T15:05:28Z","action":"issue-open","repo":"kkryuw/Luotianyi-Yuezhengling-Yanhe-vocaloid5-orignal-source","number":2}
 {"at":"2026-12-17T15:05:29Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":3}
 {"at":"2026-12-17T19:45:10Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T21:43:28Z","action":"exclude","repo":"1c7/chinese-independent-developer","id":104337773,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:32Z","action":"exclude","repo":"UnderleveledBuilder/awesome-short-drama-skills","id":1417945786,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:32Z","action":"exclude","repo":"Cyletix/CyIME","id":1381061871,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:35Z","action":"exclude","repo":"YSGStudyHards/Awesome-Tools","id":789432561,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:36Z","action":"exclude","repo":"guanguans/favorite-link","id":146532740,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:38Z","action":"exclude","repo":"zhuima/awesome-cloudflare","id":783124783,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:41Z","action":"exclude","repo":"llf007/public-apis-cn","id":808060572,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:43:41Z","action":"catalog-scan","scanned":108,"queued":0,"excluded":7,"updated":0,"water":"2026-12-17"}

@@ -8,6 +8,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 104337773,
+      "full_name": "1c7/chinese-independent-developer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 231284165,
       "full_name": "894021249/yanhengbing",
       "reason": "empty repository",
@@ -38,6 +44,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1381061871,
+      "full_name": "Cyletix/CyIME",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 1435177678,
       "full_name": "edsfod/yanhe-agent",
       "reason": "archived",
@@ -52,6 +64,12 @@
     {
       "id": 163591278,
       "full_name": "GitHubDaily/GitHubDaily",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 146532740,
+      "full_name": "guanguans/favorite-link",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     },
@@ -122,6 +140,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 808060572,
+      "full_name": "llf007/public-apis-cn",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 870502969,
       "full_name": "lunar-eccentricity/yanhe.github.io",
       "reason": "empty repository",
@@ -172,6 +196,12 @@
     {
       "id": 218233431,
       "full_name": "shockerli/go-awesome",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1417945786,
+      "full_name": "UnderleveledBuilder/awesome-short-drama-skills",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     },
@@ -302,9 +332,21 @@
       "at": "2026-12-17"
     },
     {
+      "id": 789432561,
+      "full_name": "YSGStudyHards/Awesome-Tools",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
       "id": 244093398,
       "full_name": "zerofancy/qt-maze",
       "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 783124783,
+      "full_name": "zhuima/awesome-cloudflare",
+      "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
     }
   ]
