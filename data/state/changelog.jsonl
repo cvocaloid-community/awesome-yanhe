@@ -1,1 +1,53 @@
 {"at":"2026-12-17T07:18:22Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:15:22Z","action":"exclude","repo":"justjavac/free-programming-books-zh_CN","id":14098069,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:24Z","action":"exclude","repo":"ruanyf/free-books","id":203130239,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:24Z","action":"exclude","repo":"AiHubCN/Awesome-Chinese-LLM","id":643916827,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:25Z","action":"exclude","repo":"jobbole/awesome-python-cn","id":45456804,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:25Z","action":"exclude","repo":"jobbole/awesome-go-cn","id":45458578,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:26Z","action":"exclude","repo":"jobbole/awesome-java-cn","id":43482568,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:27Z","action":"exclude","repo":"GitHubDaily/GitHubDaily","id":163591278,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:30Z","action":"exclude","repo":"jobbole/awesome-cpp-cn","id":45457072,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:31Z","action":"exclude","repo":"0voice/Introduction-to-Golang","id":394120836,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:31Z","action":"exclude","repo":"crownpku/Awesome-Chinese-NLP","id":97191792,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:32Z","action":"exclude","repo":"jobbole/awesome-machine-learning-cn","id":45461779,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:32Z","action":"exclude","repo":"yangwenmai/learning-golang","id":86008678,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:34Z","action":"exclude","repo":"Wechat-ggGitHub/Awesome-GitHub-Repo","id":442071289,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:37Z","action":"exclude","repo":"FeeiCN/Cobra","id":56305022,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:15:37Z","action":"exclude","repo":"jobbole/awesome-c-cn","id":45458777,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:38Z","action":"exclude","repo":"shockerli/go-awesome","id":218233431,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"HansZ8/YanHeKT_Downloader","id":622257932,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhe1994/yanhe","id":122335833,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"ilikelove/yanhe","id":120983472,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhezhao286-create/Yanhe","id":1358812226,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"YanXiaoHe/Yanhe","id":181244590,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"edsfod/yanhe-agent","id":1435177678,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"OskajhZ/BIT-Yanhe-Group6-G1-Robot","id":1500100878,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5","id":609395743,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhe6413/yanhe6413","id":468620703,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"Arda-858/yanhesap2","id":1323287924,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanher77/yanher77","id":522773703,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"YanheZhai/YanheZhai","id":743870983,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"YanheChang/YanheChang.github.io","id":108525803,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhechao/yanhechao","id":26081977,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"MrMo5235/Yanheju","id":963089964,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanheven/yanheven","id":22577648,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"wangyanhekuaile-a11y/yanhewang","id":1182967636,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhee2147/yanhee","id":101063454,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"Notchanon/DEPOY_YANHEE","id":793870718,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"894021249/yanhengbing","id":231284165,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"zerofancy/qt-maze","id":244093398,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanherui/yanherui","id":27902674,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanheng666/yanheng","id":211530680,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhehehehehe/yanhehehehehe","id":812642557,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhezzz/yanhezzz","id":394927635,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanhes/yanhes","id":130193477,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"owwxeqc/YanHelper","id":1464484324,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"SameMaster/YanHeng","id":1004770666,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"a0937315379-ctrl/yanhe-music-live","id":1430604198,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"Notchanon/DEPLOYMENT_YANHEE","id":793870524,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"YanHeYing/YanHeYing","id":28472030,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"yanHeng0080/yanHeng0080","id":481851257,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"lunar-eccentricity/yanhe.github.io","id":870502969,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"YanHenrique1/YanHenrique1","id":396512504,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"exclude","repo":"lhc967/YanHe123","id":1142462247,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:15:39Z","action":"catalog-scan","scanned":300,"queued":1,"excluded":51,"updated":0,"water":"2026-12-17"}
