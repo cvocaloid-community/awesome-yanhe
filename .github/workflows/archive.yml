@@ -1,4 +1,4 @@
-name: p2
+name: archive
 on: workflow_dispatch
 jobs:
   x:
