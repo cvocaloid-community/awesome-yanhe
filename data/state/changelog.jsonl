@@ -64,3 +64,6 @@
 {"at":"2026-12-17T21:43:41Z","action":"exclude","repo":"llf007/public-apis-cn","id":808060572,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:43:41Z","action":"catalog-scan","scanned":108,"queued":0,"excluded":7,"updated":0,"water":"2026-12-17"}
 {"at":"2026-12-17T23:38:35Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-18T03:42:07Z","action":"exclude","repo":"thuquant/awesome-quant","id":58469357,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T03:42:08Z","action":"exclude","repo":"YSGStudyHards/DotNetGuide","id":302375024,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T03:42:16Z","action":"catalog-scan","scanned":109,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}

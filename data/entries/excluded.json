@@ -200,6 +200,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 58469357,
+      "full_name": "thuquant/awesome-quant",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
       "id": 1417945786,
       "full_name": "UnderleveledBuilder/awesome-short-drama-skills",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -336,6 +342,12 @@
       "full_name": "YSGStudyHards/Awesome-Tools",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 302375024,
+      "full_name": "YSGStudyHards/DotNetGuide",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
     },
     {
       "id": 244093398,
