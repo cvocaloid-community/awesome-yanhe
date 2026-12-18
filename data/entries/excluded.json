@@ -338,6 +338,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 193681900,
+      "full_name": "yinggaozhen/awesome-go-cn",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
       "id": 789432561,
       "full_name": "YSGStudyHards/Awesome-Tools",
       "reason": "aggregator: README indexes many unrelated repositories",
