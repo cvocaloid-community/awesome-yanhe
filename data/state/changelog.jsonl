@@ -78,3 +78,16 @@
 {"at":"2026-12-19T01:17:35Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-19"}
 {"at":"2026-12-19T03:37:22Z","action":"exclude","repo":"chenyl8848/great-open-source-project","id":595514462,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-19T03:37:25Z","action":"catalog-scan","scanned":109,"queued":0,"excluded":1,"updated":0,"water":"2026-12-19"}
+{"at":"2026-12-19T06:26:11Z","action":"exclude","repo":"8801chat/qnchu","id":1502889247,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:12Z","action":"exclude","repo":"healtright/wajtu","id":1502889250,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:12Z","action":"exclude","repo":"xzhangm/qvlm","id":1502889248,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:12Z","action":"exclude","repo":"darkmap4/nmco","id":1502889249,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:13Z","action":"exclude","repo":"vectorcrisp9/llmi","id":1502913359,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:13Z","action":"exclude","repo":"brave-xenon79/wmvir","id":1502913360,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:13Z","action":"exclude","repo":"nebula9708/lstfn","id":1502913358,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:14Z","action":"exclude","repo":"willow5248/eblim","id":1502913369,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:14Z","action":"exclude","repo":"orbit498/jkpdb","id":1502913357,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:14Z","action":"exclude","repo":"rapid-echo55/qkgnz","id":1502913366,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:15Z","action":"exclude","repo":"nicud99azct9/lhgep","id":1502913362,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:15Z","action":"exclude","repo":"eager-zephyr33/jnta","id":1502913363,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:26:15Z","action":"radar-scan","scanned":22,"queued":0,"excluded":12,"skipped":10,"watermark":"2026-12-19"}
