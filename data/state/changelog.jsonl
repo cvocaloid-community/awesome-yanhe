@@ -113,3 +113,4 @@
 {"at":"2026-12-20T21:00:38Z","action":"catalog-scan","scanned":108,"queued":0,"excluded":0,"updated":0,"water":"2026-12-20"}
 {"at":"2026-12-20T23:34:20Z","action":"radar-scan","scanned":16,"queued":0,"excluded":0,"skipped":15,"watermark":"2026-12-20"}
 {"at":"2026-12-21T03:41:47Z","action":"catalog-scan","scanned":108,"queued":0,"excluded":0,"updated":0,"water":"2026-12-21"}
+{"at":"2026-12-21T05:40:02Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-21"}
