@@ -121,3 +121,5 @@
 {"at":"2026-12-22T03:56:00Z","action":"radar-scan","scanned":13,"queued":0,"excluded":0,"skipped":13,"watermark":"2026-12-22"}
 {"at":"2026-12-22T06:00:22Z","action":"catalog-scan","scanned":106,"queued":0,"excluded":0,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-22T11:36:32Z","action":"radar-scan","scanned":5,"queued":0,"excluded":0,"skipped":5,"watermark":"2026-12-22"}
+{"at":"2026-12-22T13:49:47Z","action":"exclude","repo":"lizhe2004/Awesome-LLM-RAG-Application","id":736099258,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-22T13:50:00Z","action":"catalog-scan","scanned":107,"queued":0,"excluded":1,"updated":0,"water":"2026-12-22"}
