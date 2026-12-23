@@ -127,5 +127,5 @@
 {"at":"2026-12-22T22:42:25Z","action":"catalog-scan","scanned":108,"queued":0,"excluded":0,"updated":0,"water":"2026-12-22"}
 {"at":"2026-12-23T00:29:31Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-23"}
 {"at":"2026-12-23T02:11:25Z","action":"catalog-scan","scanned":108,"queued":1,"excluded":0,"updated":0,"water":"2026-12-23"}
-{"at":"2026-12-23T02:18:32Z","action":"exclude","repo":"yzfly/awesome-jev-zh","id":1375473949,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
-{"at":"2026-12-23T02:18:33Z","action":"catalog-scan","scanned":104,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T02:19:15Z","action":"exclude","repo":"yzfly/awesome-jev-zh","id":1375473949,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T02:19:16Z","action":"catalog-scan","scanned":104,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
