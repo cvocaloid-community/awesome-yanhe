@@ -116,6 +116,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 19644242,
+      "full_name": "Gracker/awesome-android-ai-dev-sources",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-27"
+    },
+    {
       "id": 146532740,
       "full_name": "guanguans/favorite-link",
       "reason": "aggregator: README indexes many unrelated repositories",
