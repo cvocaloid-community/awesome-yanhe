@@ -218,6 +218,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 531380835,
+      "full_name": "k2-fsa/sherpa-onnx",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-29"
+    },
+    {
       "id": 609395743,
       "full_name": "kkryuw/Luotianyi-Yuezhengling-Yanhe-VOCALOID5",
       "reason": "empty repository",
