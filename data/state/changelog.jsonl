@@ -201,3 +201,4 @@
 {"at":"2026-12-30T04:40:51Z","action":"exclude","repo":"datawhalechina/learn-nlp-with-transformers","id":356890543,"reason":"archived","actor":"automation"}
 {"at":"2026-12-30T04:40:56Z","action":"exclude","repo":"datawhalechina/thorough-pytorch","id":391280431,"reason":"archived","actor":"automation"}
 {"at":"2026-12-30T04:41:03Z","action":"catalog-scan","scanned":111,"queued":0,"excluded":3,"updated":0,"water":"2026-12-30"}
+{"at":"2026-12-30T06:23:56Z","action":"radar-scan","scanned":42,"queued":0,"excluded":0,"skipped":41,"watermark":"2026-12-30"}
