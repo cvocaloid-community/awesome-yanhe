@@ -92,10 +92,28 @@
       "at": "2026-12-19"
     },
     {
+      "id": 356890543,
+      "full_name": "datawhalechina/learn-nlp-with-transformers",
+      "reason": "archived",
+      "at": "2026-12-30"
+    },
+    {
+      "id": 764508158,
+      "full_name": "datawhalechina/llms-from-scratch-cn",
+      "reason": "archived",
+      "at": "2026-12-30"
+    },
+    {
       "id": 486056068,
       "full_name": "datawhalechina/office-automation",
       "reason": "archived",
       "at": "2026-12-29"
+    },
+    {
+      "id": 391280431,
+      "full_name": "datawhalechina/thorough-pytorch",
+      "reason": "archived",
+      "at": "2026-12-30"
     },
     {
       "id": 1502913363,

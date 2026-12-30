@@ -197,3 +197,7 @@
 {"at":"2026-12-29T17:59:58Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-29"}
 {"at":"2026-12-29T22:59:47Z","action":"catalog-scan","scanned":111,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T23:37:25Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-29"}
+{"at":"2026-12-30T04:40:50Z","action":"exclude","repo":"datawhalechina/llms-from-scratch-cn","id":764508158,"reason":"archived","actor":"automation"}
+{"at":"2026-12-30T04:40:51Z","action":"exclude","repo":"datawhalechina/learn-nlp-with-transformers","id":356890543,"reason":"archived","actor":"automation"}
+{"at":"2026-12-30T04:40:56Z","action":"exclude","repo":"datawhalechina/thorough-pytorch","id":391280431,"reason":"archived","actor":"automation"}
+{"at":"2026-12-30T04:41:03Z","action":"catalog-scan","scanned":111,"queued":0,"excluded":3,"updated":0,"water":"2026-12-30"}
